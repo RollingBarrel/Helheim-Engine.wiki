@@ -1,7 +1,8 @@
 #### Setting Up the Scene
-Ensure that your scene includes the following scripts:
+Ensure that your scene includes the following items:
 1. **GameManager**
 2. **AudioManager** (This GameObject must also have an AudioSource component)
+3. **AudioListenerComponent** (Usually follows with Player or Camera)
 
 #### Calling Audio Action
 In your script, you can call audio functions as follows:
