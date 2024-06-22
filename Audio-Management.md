@@ -56,9 +56,9 @@ Example
 - `mSFX4sID = GameManager::GetInstance()->GetAudio()->Release(SFX::GUNFIRE, mSFX4sID);`
 
 #### Playing One-Shot Sound Effects
-For one-time sound effects that **do not need **to be released:
+For one-time sound effects that **do not need** to be released:
 ```cpp
-// Play a one-shot sound effect
+// Play a one-shot sound effect 
 // Parameters:
 // - SFX: Enum defined in AudioManager.h
 // - position: Optional, if the audio has 3D information (default: {0.0f, 0.0f, 0.0f})
